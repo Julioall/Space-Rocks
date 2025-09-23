@@ -30,7 +30,7 @@ else if (hit_state == 1) {
     sprite_index = spr_small;
 
     // 2) cria o segundo pequeno
-    var other_small = instance_create_layer(x, y, "Instances", obj_rock);
+    var other_small = instance_create_layer(x, y, "Instances", obj_meteor);
     other_small.sprite_index = spr_small;
 
     // estado: ambos já estão no estágio "pequeno"
@@ -67,7 +67,7 @@ else {
     // (spawns serão controlados pelo obj_game ou aqui, se quiser)
 
     // Se quiser respawn local (máx. 12 na room):
-    if (instance_number(obj_rock) < 12) {
+    if (instance_number(obj_meteor) < 12) {
         // Decide família com base no sprite atual (round vs square)
         var is_round_family =
             (sprite_index == meteor_small) || (sprite_index == meteor_detailedSmall) ||
@@ -85,7 +85,7 @@ else {
             default:nx = irandom(room_width); ny = room_height + 100; break;
         }
 
-        var m = instance_create_layer(nx, ny, "Instances", obj_rock);
+        var m = instance_create_layer(nx, ny, "Instances", obj_meteor);
         m.sprite_index = spr_big;
         m.hit_state    = 0;             // volta ao ciclo "grande"
         m.speed        = 1 + random(0.5);

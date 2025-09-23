@@ -17,7 +17,7 @@ if (keyboard_check(vk_down) || keyboard_check(ord("S"))) {
 move_wrap(true, true, 0);
 
 // Cooldown do tiro
-if (fire_cooldown > 0) fire_cooldown -= 0.25;
+if (fire_cooldown > 0) fire_cooldown -= 0.5;
 
 // Metralhadora (botão esquerdo)
 if (mouse_check_button(mb_left) && fire_cooldown <= 0) {

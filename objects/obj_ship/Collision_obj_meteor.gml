@@ -8,7 +8,7 @@ nx /= len; ny /= len;
 // 1) separar (sair da sobreposição)
 var sep_steps = ceil(max(4, speed)); // empurra no mínimo 4 px, ou proporcional à velocidade
 repeat (sep_steps) {
-    if (!place_meeting(x, y, obj_rock)) break;
+    if (!place_meeting(x, y, obj_meteor)) break;
     x += nx;
     y += ny;
 }
