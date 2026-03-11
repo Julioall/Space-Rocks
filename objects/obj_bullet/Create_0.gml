@@ -1,5 +1,8 @@
-image_xscale = 0.5;
-image_yscale = 0.5;
-
-motion_add(obj_ship.image_angle+90, 25);
-image_angle = obj_ship.image_angle;
+initialized = false;
+owner_id = noone;
+fire_angle = 0;
+bullet_speed = 20;
+damage = 1;
+image_xscale = 0.45;
+image_yscale = 0.45;
+image_angle = 0;

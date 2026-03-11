@@ -1,6 +1,13 @@
 fire_cooldown = 0;
-i_frames = 0;       // invulnerabilidade pós-hit (frames)
-bounce = 0.6;       // restituição do “rebote” (0..1)
+thruster_cooldown = 0;
+i_frames = 45;
+bounce = 0.6;
 recoil_push = 1;
 max_hp = 100;
-hp = max_hp;// empurrão extra para longe da pedra
+hp = max_hp;
+thrust_power = 0.18;
+brake_power = 0.12;
+drag = 0.985;
+max_speed = 8;
+bullet_speed = 20;
+fire_delay = 6;
