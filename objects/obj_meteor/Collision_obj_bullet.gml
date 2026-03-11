@@ -1,7 +1,8 @@
 /// obj_rock - Collision with obj_bullet
 
-with (other) instance_destroy();
-effect_create_above(ef_firework, x, y, 1, c_white);
+var hit_fx_colour = other.hit_fx_colour;
+global.resolve_projectile_hit(other);
+effect_create_above(ef_firework, x, y, 1, hit_fx_colour);
 
 direction = random(360);
 

@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"SimpleSpace",
-    "path":"folders/Sprites/SimpleSpace.yy",
+    "name":"Stations",
+    "path":"folders/Sprites/Space/Stations.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

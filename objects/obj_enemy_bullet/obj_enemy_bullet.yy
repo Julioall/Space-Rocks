@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Laser_Bullet_11177",
-    "path":"sprites/Laser_Bullet_11177/Laser_Bullet_11177.yy",
+    "name":"Laser_Bullet_5",
+    "path":"sprites/Laser_Bullet_5/Laser_Bullet_5.yy",
   },
   "spriteMaskId":null,
   "visible":true,

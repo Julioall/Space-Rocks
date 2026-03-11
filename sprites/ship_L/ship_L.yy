@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"SimpleSpace",
-    "path":"folders/Sprites/SimpleSpace.yy",
+    "name":"Player",
+    "path":"folders/Sprites/Ships/Player.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

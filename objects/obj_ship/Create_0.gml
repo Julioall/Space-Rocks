@@ -11,3 +11,6 @@ drag = 0.985;
 max_speed = 8;
 bullet_speed = 20;
 fire_delay = 6;
+available_weapons = ["player_blaster", "player_scatter", "player_rail", "player_missile"];
+weapon_index = 0;
+current_weapon_id = available_weapons[weapon_index];

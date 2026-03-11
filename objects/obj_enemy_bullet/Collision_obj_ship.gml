@@ -3,4 +3,4 @@ if (other.i_frames <= 0) {
     other.i_frames = 20;
 }
 
-instance_destroy();
+global.resolve_projectile_hit(id);

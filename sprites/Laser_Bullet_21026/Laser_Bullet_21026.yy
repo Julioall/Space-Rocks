@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"Yellow",
-    "path":"folders/Sprites/Lasers Bullets/Yellow.yy",
+    "path":"folders/Sprites/Weapons/Lasers/Yellow.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -33,7 +33,25 @@ if (move_speed > max_speed) {
     vspeed = lengthdir_y(max_speed, move_dir);
 }
 
-move_wrap(true, true, 0);
+var world_margin = 40;
+
+if (x < world_margin) {
+    x = world_margin;
+    if (hspeed < 0) hspeed = 0;
+}
+else if (x > room_width - world_margin) {
+    x = room_width - world_margin;
+    if (hspeed > 0) hspeed = 0;
+}
+
+if (y < world_margin) {
+    y = world_margin;
+    if (vspeed < 0) vspeed = 0;
+}
+else if (y > room_height - world_margin) {
+    y = room_height - world_margin;
+    if (vspeed > 0) vspeed = 0;
+}
 
 if (fire_cooldown > 0) {
     fire_cooldown--;
@@ -48,18 +66,36 @@ if (i_frames > 0) {
     image_alpha = 1;
 }
 
+if (keyboard_check_pressed(ord("Q"))) {
+    weapon_index--;
+
+    if (weapon_index < 0) {
+        weapon_index = array_length(available_weapons) - 1;
+    }
+
+    current_weapon_id = available_weapons[weapon_index];
+}
+
+if (keyboard_check_pressed(ord("E"))) {
+    weapon_index++;
+
+    if (weapon_index >= array_length(available_weapons)) {
+        weapon_index = 0;
+    }
+
+    current_weapon_id = available_weapons[weapon_index];
+}
+
+for (var slot = 0; slot < array_length(available_weapons); slot++) {
+    if (keyboard_check_pressed(ord(string(slot + 1)))) {
+        weapon_index = slot;
+        current_weapon_id = available_weapons[weapon_index];
+    }
+}
+
 if (mouse_check_button(mb_left) && fire_cooldown <= 0 && !global.game_over) {
-    var bullet = instance_create_layer(
-        x + lengthdir_x(30, forward_dir),
-        y + lengthdir_y(30, forward_dir),
-        "Instances",
-        obj_bullet
-    );
-    bullet.owner_id = id;
-    bullet.fire_angle = image_angle;
-    bullet.bullet_speed = bullet_speed;
-    bullet.damage = 1;
-    fire_cooldown = fire_delay;
+    var weapon = global.fire_weapon(id, current_weapon_id, image_angle);
+    fire_cooldown = weapon.cooldown;
 }
 
 if (hp <= 0) {

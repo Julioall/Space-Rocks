@@ -13,6 +13,7 @@ if (form == 0) {
 
 // Estado de hits
 hit_state = 0;
+rotation_speed = random_range(0.4, 1.1) * choose(-1, 1);
 
 // Movimento inicial aleatório
 speed       = 1;

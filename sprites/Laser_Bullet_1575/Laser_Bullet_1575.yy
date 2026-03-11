@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Purpure",
-    "path":"folders/Sprites/Lasers Bullets/Purpure.yy",
+    "name":"Purple",
+    "path":"folders/Sprites/Weapons/Lasers/Purple.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
